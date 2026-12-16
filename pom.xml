@@ -45,8 +45,7 @@
 			            <replicas>1</replicas>
 			            <vCores>0.1</vCores>
 
-			            <connectedAppClientId>${ANYPOINT_CLIENT_ID}</connectedAppClientId>
-			            <connectedAppClientSecret>${ANYPOINT_CLIENT_SECRET}</connectedAppClientSecret>
+			            <server>anypoint-exchange-v3</server>
 			            <connectedAppGrantType>client_credentials</connectedAppGrantType>
 			        </cloudhub2Deployment>
     </configuration>
