@@ -39,7 +39,7 @@
 			            <environment>Sandbox</environment>
 			            <businessGroupId>ed18ba63-f16b-4a9a-8298-7524c35e8763</businessGroupId>
 			            
-			            <target>${env.CH2_TARGET}</target>
+			            <target>${targetName}</target>
 			            <muleVersion>${app.runtime}</muleVersion>
 			            <applicationName>sample</applicationName>
 			            <replicas>1</replicas>
